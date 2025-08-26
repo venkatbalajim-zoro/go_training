@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Venkatbalaji M",
+        "maths": 100,
+        "literature": 99,
+        "physics": 98,
+        "average": 99.2
+    },
+    {
+        "name": "Madheswaran",
+        "maths": 99.5,
+        "literature": 98.5,
+        "physics": 100,
+        "average": 99.2
+    }
+]
